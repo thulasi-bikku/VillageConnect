@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VillageConnect - Smart Village Governance</title>
+  <link rel="stylesheet" href="style.css">
+  <head>
+  <!-- Already existing stuff stays here -->
+
+  <!-- ADD THESE 3 LINES -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#1A7A4A">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" 
+        content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="VillageConnect">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+
+</head>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">🏡 VillageConnect</div>
+    <div class="nav-links">
+      <a href="register.html" class="nav-link">Login / Register</a>
+      <a href="performance.html" class="nav-link">📊 Performance Board</a>
+      <a href="admin.html" class="nav-link admin-btn">Officer Login</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <h1>Smart Village Governance</h1>
+    <p>Report issues, track complaints, and hold officials accountable</p>
+    <div class="hero-btns">
+      <a href="register.html" class="btn-primary">Report an Issue</a>
+      <a href="performance.html" class="btn-secondary">View Performance Board</a>
+    </div>
+  </div>
+
+  <div class="features">
+    <div class="feature-card">
+      <div class="feature-icon">🤖</div>
+      <h3>AI Categorization</h3>
+      <p>Complaints are automatically categorized and routed to the right department</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">⚡</div>
+      <h3>Auto Escalation</h3>
+      <p>Unresolved complaints escalate from Sarpanch → Mandal → MLA → Collector</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📊</div>
+      <h3>Public Dashboard</h3>
+      <p>Anyone can see officer performance and complaint resolution rates</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📱</div>
+      <h3>Easy Reporting</h3>
+      <p>Register with phone number and submit complaints in minutes</p>
+    </div>
+  </div>
+
+  <div class="escalation-section">
+    <h2>How Escalation Works</h2>
+    <div class="escalation-steps">
+      <div class="esc-step green">
+        <div class="esc-num">1</div>
+        <h4>Sarpanch</h4>
+        <p>Day 0–7</p>
+      </div>
+      <div class="esc-arrow">→</div>
+      <div class="esc-step yellow">
+        <div class="esc-num">2</div>
+        <h4>Mandal Officer</h4>
+        <p>Day 7–14</p>
+      </div>
+      <div class="esc-arrow">→</div>
+      <div class="esc-step orange">
+        <div class="esc-num">3</div>
+        <h4>MLA</h4>
+        <p>Day 14–21</p>
+      </div>
+      <div class="esc-arrow">→</div>
+      <div class="esc-step red">
+        <div class="esc-num">4</div>
+        <h4>District Collector</h4>
+        <p>Day 21+</p>
+      </div>
+    </div>
+  </div>
+  <!-- ADD THIS before </body> -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/service-worker.js')
+          .then((reg) => console.log('Service Worker registered!', reg))
+          .catch((err) => console.log('Service Worker failed:', err));
+      });
+    }
+  </script>
+  <!-- WhatsApp Floating Button -->
+<a href="https://wa.me/917989686975?text=Hello%20VillageConnect!%20I%20want%20to%20report%20an%20issue." 
+   target="_blank"
+   id="whatsapp-btn"
+   style="
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #25D366;
+    color: white;
+    border-radius: 50px;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    z-index: 9999;
+    transition: transform 0.2s;">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
+       width="28" height="28"/>
+  Contact Us
+</a>
+
+</body>
+</body>
+</html>
