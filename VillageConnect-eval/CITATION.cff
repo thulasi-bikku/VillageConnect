@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript."
+title: "VillageConnect: evaluation and reference-implementation package"
+type: software
+authors:
+  - family-names: Pujari
+    given-names: Jeevana Jyothi
+  - family-names: Bikku
+    given-names: Thulasi
+  - family-names: Panguluri
+    given-names: Padmavathi
+  - family-names: Satyasree
+    given-names: K. P. N. V.
+  - family-names: Jadah
+    given-names: Hamid Mohsin
+  - family-names: Malik
+    given-names: Ishfaq Ahmad
+repository-code: "https://github.com/thulasi-bikku/VillageConnect"
+license: MIT
+version: 1.0.0
